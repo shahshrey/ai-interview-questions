@@ -6,7 +6,7 @@ Organized by company, then by role. Each role page has the likely interview loop
 
 These are estimates built from public job listings, public hiring guides and candidate reports. They are not real or leaked questions.
 
-**9 companies, 29 roles, 481 questions.**
+**9 companies, 30 roles, 498 questions.**
 
 ## Contents
 
@@ -24,6 +24,7 @@ These are estimates built from public job listings, public hiring guides and can
 
 - [Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)](capital-one/applied-researcher-llm-core-agentic-ai/): 15 questions
 - [Machine Learning Engineer 4 (Python, AWS, SQL, GenAI), Enterprise Platforms Technology](capital-one/machine-learning-engineer-4-genai-eptech/): 18 questions
+- [Staff AI Engineer (Reinforcement Learning for High-Stakes Financial Decisions)](capital-one/staff-ai-engineer-reinforcement-learning/): 17 questions
 
 ## Databricks
 
