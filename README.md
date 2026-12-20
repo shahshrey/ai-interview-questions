@@ -6,7 +6,7 @@ Organized by company, then by role. Each role page has the likely interview loop
 
 These are estimates built from public job listings, public hiring guides and candidate reports. They are not real or leaked questions.
 
-**9 companies, 37 roles, 608 questions.**
+**9 companies, 38 roles, 623 questions.**
 
 ## Contents
 
@@ -46,6 +46,7 @@ These are estimates built from public job listings, public hiring guides and can
 
 - [Research Engineer, Chemical, Biological and Nuclear AI Safety](google-deepmind/research-engineer-cbrn-ai-safety/): 16 questions
 - [Research Scientist, Gemini Agent Safety Post Training](google-deepmind/research-scientist-gemini-agent-safety-post-training/): 15 questions
+- [Staff Software Engineer, DeepMind](google-deepmind/staff-software-engineer-genai-eval-platform/): 15 questions
 
 ## Meta
 
