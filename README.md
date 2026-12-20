@@ -6,7 +6,7 @@ Organized by company, then by role. Each role page has the likely interview loop
 
 These are estimates built from public job listings, public hiring guides and candidate reports. They are not real or leaked questions.
 
-**9 companies, 38 roles, 623 questions.**
+**9 companies, 39 roles, 638 questions.**
 
 ## Contents
 
@@ -55,6 +55,7 @@ These are estimates built from public job listings, public hiring guides and can
 - [AI Research Scientist, Robotics (Meta Superintelligence Labs)](meta/ai-research-scientist-robotics-msl/): 16 questions
 - [Security Engineer, Applied AI](meta/security-engineer-applied-ai/): 17 questions
 - [Software Engineer, Machine Learning](meta/software-engineer-machine-learning/): 15 questions
+- [Software Engineer, Machine Learning RecSys](meta/software-engineer-machine-learning-recsys/): 15 questions
 
 ## Netflix
 
