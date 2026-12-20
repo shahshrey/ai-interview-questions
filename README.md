@@ -6,7 +6,7 @@ Organized by company, then by role. Each role page has the likely interview loop
 
 These are estimates built from public job listings, public hiring guides and candidate reports. They are not real or leaked questions.
 
-**9 companies, 34 roles, 563 questions.**
+**9 companies, 35 roles, 578 questions.**
 
 ## Contents
 
@@ -74,6 +74,7 @@ These are estimates built from public job listings, public hiring guides and can
 - [AI Systems Engineer, Codex Agents](openai/ai-systems-engineer-codex-agents/): 17 questions
 - [Applied AI Engineer, Sign in with ChatGPT](openai/applied-ai-engineer-sign-in-with-chatgpt/): 16 questions
 - [Machine Learning Engineer, Implicit Signals](openai/machine-learning-engineer-implicit-signals/): 17 questions
+- [Machine Learning Engineer, Monetization AI/ML](openai/machine-learning-engineer-monetization-ai-ml/): 15 questions
 - [Software Engineer, AI for Chip Design](openai/software-engineer-ai-for-chip-design/): 16 questions
 
 ## Perplexity
