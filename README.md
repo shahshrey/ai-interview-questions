@@ -6,7 +6,7 @@ Organized by company, then by role. Each role page has the likely interview loop
 
 These are estimates built from public job listings, public hiring guides and candidate reports. They are not real or leaked questions.
 
-**9 companies, 48 roles, 787 questions.**
+**9 companies, 49 roles, 804 questions.**
 
 ## Contents
 
@@ -28,6 +28,7 @@ These are estimates built from public job listings, public hiring guides and can
 - [Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX)](capital-one/machine-learning-engineer-4-ifx/): 15 questions
 - [Machine Learning Engineer 5 (Finance Tech)](capital-one/machine-learning-engineer-5-finance-tech/): 17 questions
 - [Staff AI Engineer (Reinforcement Learning for High-Stakes Financial Decisions)](capital-one/staff-ai-engineer-reinforcement-learning/): 17 questions
+- [Staff AI Engineer, GenAI Platform Services](capital-one/staff-ai-engineer-genai-platform-services/): 17 questions
 
 ## Databricks
 
