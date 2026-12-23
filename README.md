@@ -6,7 +6,7 @@ Organized by company, then by role. Each role page has the likely interview loop
 
 These are estimates built from public job listings, public hiring guides and candidate reports. They are not real or leaked questions.
 
-**9 companies, 42 roles, 686 questions.**
+**9 companies, 43 roles, 703 questions.**
 
 ## Contents
 
@@ -22,6 +22,7 @@ These are estimates built from public job listings, public hiring guides and can
 
 ## Capital One
 
+- [AI Engineer 4 (MLX, Agentic AI, Gen AI workflows)](capital-one/ai-engineer-4-mlx-agentic-ai/): 17 questions
 - [Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)](capital-one/applied-researcher-llm-core-agentic-ai/): 15 questions
 - [Machine Learning Engineer 4 (Python, AWS, SQL, GenAI), Enterprise Platforms Technology](capital-one/machine-learning-engineer-4-genai-eptech/): 18 questions
 - [Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX)](capital-one/machine-learning-engineer-4-ifx/): 15 questions
