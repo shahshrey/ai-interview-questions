@@ -6,7 +6,7 @@ Organized by company, then by role. Each role page has the likely interview loop
 
 These are estimates built from public job listings, public hiring guides and candidate reports. They are not real or leaked questions.
 
-**9 companies, 49 roles, 804 questions.**
+**9 companies, 50 roles, 820 questions.**
 
 ## Contents
 
@@ -79,6 +79,7 @@ These are estimates built from public job listings, public hiring guides and can
 - [Senior Software Engineer, AI Inference Performance](nvidia/senior-software-engineer-ai-inference-performance/): 17 questions
 - [Senior Software Engineer, Agentic AI](nvidia/senior-software-engineer-agentic-ai/): 17 questions
 - [Senior Software Engineer, Agentic Systems](nvidia/senior-software-engineer-agentic-systems/): 16 questions
+- [Senior Software Engineer, Local AI](nvidia/senior-software-engineer-local-ai/): 16 questions
 - [Senior Software Engineer, Machine Learning](nvidia/senior-software-engineer-ml-agentic-evaluation/): 15 questions
 - [Senior System Software Engineer, Agentic AI Safety, NeMo Guardrails](nvidia/senior-system-software-engineer-agentic-ai-safety-nemo-guardrails/): 16 questions
 
