@@ -6,7 +6,7 @@ Organized by company, then by role. Each role page has the likely interview loop
 
 These are estimates built from public job listings, public hiring guides and candidate reports. They are not real or leaked questions.
 
-**9 companies, 44 roles, 720 questions.**
+**9 companies, 45 roles, 737 questions.**
 
 ## Contents
 
@@ -88,6 +88,7 @@ These are estimates built from public job listings, public hiring guides and can
 
 ## Perplexity
 
+- [Member of Technical Staff (Applied AI Engineer, Agent Capabilities)](perplexity/mts-applied-ai-engineer-agent-capabilities/): 17 questions
 - [Member of Technical Staff (Machine Learning Engineer, Search Agent RL)](perplexity/mts-ml-engineer-search-agent-rl/): 16 questions
 - [Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)](perplexity/mts-software-engineer-enterprise-agent-evals/): 17 questions
 
