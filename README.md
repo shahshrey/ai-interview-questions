@@ -6,7 +6,7 @@ Organized by company, then by role. Each role page has the likely interview loop
 
 These are estimates built from public job listings, public hiring guides and candidate reports. They are not real or leaked questions.
 
-**9 companies, 46 roles, 754 questions.**
+**9 companies, 47 roles, 771 questions.**
 
 ## Contents
 
@@ -56,6 +56,7 @@ These are estimates built from public job listings, public hiring guides and can
 - [AI Research Engineer (multimodal foundation models)](meta/ai-research-engineer-multimodal/): 17 questions
 - [AI Research Scientist, LLM Post-Training (Meta Superintelligence Labs)](meta/ai-research-scientist-llm-post-training-msl/): 19 questions
 - [AI Research Scientist, Robotics (Meta Superintelligence Labs)](meta/ai-research-scientist-robotics-msl/): 16 questions
+- [Research Engineer, Monetization GenAI](meta/research-engineer-monetization-genai/): 17 questions
 - [Security Engineer, Applied AI](meta/security-engineer-applied-ai/): 17 questions
 - [Software Engineer, Machine Learning](meta/software-engineer-machine-learning/): 15 questions
 - [Software Engineer, Machine Learning RecSys](meta/software-engineer-machine-learning-recsys/): 15 questions
